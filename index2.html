@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chat Application</title>
+<link rel="stylesheet" href="style2.css">
+</head>
+<body>
+<main>
+<aside>
+<h2>CHAT<span>HUB</span></h2>
+<h3>Contacts</h3>
+<button onclick="changeUser('Alex')">Alex</button>
+<button onclick="changeUser('Sarah')">Sarah</button>
+<button onclick="changeUser('John')">John</button>
+</aside>
+<section class="chat">
+<header><h2 id="person">Alex</h2><p>Demo conversation</p></header>
+<div id="messages"></div>
+<form id="form">
+<input id="input" placeholder="Write a message..." required>
+<button>Send</button>
+</form>
+</section>
+</main>
+<script src="script2.js"></script>
+</body>
+</html>
